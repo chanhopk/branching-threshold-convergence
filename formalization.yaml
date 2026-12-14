@@ -1,0 +1,84 @@
+version: v0.4
+project:
+  name: CyclicDualPhos
+  description: Universal convergence under a common rate ratio and retained fraction.
+    Sufficient pairwise test at fixed substrate total. Two fixed totals with uniformly
+    scarce enzyme pools. These proofs concern closed rapid-equilibrium networks. Numerical
+    trajectories are illustrations. The analysis does not establish periodicity or
+    the behavior of a finite binding-rate model.
+  authors:
+  - Chan Ho Park
+  license: MIT
+sources:
+- title: A branching threshold for global convergence in rapid-equilibrium networks
+    with two-step enzyme sharing
+  authors:
+  - Chan Ho Park
+  type: article
+  location: Theorem 2.1, Theorem 2.2, Theorem 2.3
+  relationship: formalizes
+classification:
+  arxiv:
+  - math.DS
+  - q-bio.MN
+  msc2020:
+  - 92C45
+  - 34D23
+status:
+  scope: Universal convergence under a common rate ratio and retained fraction. Sufficient
+    pairwise test at fixed substrate total. Two fixed totals with uniformly scarce
+    enzyme pools. These proofs concern closed rapid-equilibrium networks. Numerical
+    trajectories are illustrations. The analysis does not establish periodicity or
+    the behavior of a finite binding-rate model.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+  - description: Universal convergence under a common rate ratio and retained fraction.
+    declaration: CyclicDualPhos.Q5.Physical.universal_iff
+    file: lean/CyclicDualPhos/Q5Boundary.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: lean/ComparatorChallenges/q5_boundary.json
+  - description: Sufficient pairwise test at fixed substrate total.
+    declaration: CyclicDualPhos.Q5.Physical.graph_limits
+    file: lean/CyclicDualPhos/Q5Graph.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: lean/ComparatorChallenges/q5_graph.json
+  - description: Two fixed totals with uniformly scarce enzyme pools.
+    declaration: CyclicDualPhos.Q5.Physical.scarce_switch
+    file: lean/CyclicDualPhos/Q7Scarce.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: lean/ComparatorChallenges/q7_scarce.json
+automation:
+  methods:
+  - method: agent
+    framework: Human-directed AI-assisted formalization
+review:
+  status: self-assessed
+alignment:
+  namespaces:
+  - CyclicDualPhos
+  statements:
+  - source: Theorem 2.1
+    lean: CyclicDualPhos.Q5.Physical.universal_iff
+    module: CyclicDualPhos.Q5Boundary
+    status: proved
+  - source: Theorem 2.2
+    lean: CyclicDualPhos.Q5.Physical.graph_limits
+    module: CyclicDualPhos.Q5Graph
+    status: proved
+  - source: Theorem 2.3
+    lean: CyclicDualPhos.Q5.Physical.scarce_switch
+    module: CyclicDualPhos.Q7Scarce
+    status: proved

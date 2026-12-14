@@ -1,0 +1,56 @@
+Build completed successfully (5859 jobs).
+Replay image sha256:a05c0edd3852871a6b1625f42c5b0b823b9d1271aaa8550b0d8e4510a80f34aa
+Cached solution source matches its Lake trace (e9974afbbd766de1)
+     2  Classical.choice, Quot.sound, propext
+PASS lab-axioms: 2 declaration(s) == expected set, standard axioms only
+Elaborating ComparatorChallenges/q5_nolimit.lean
+c63bc217c36174513bbb27464777a1c37290fce1e98dcfe8395bd957694e9e0f  comparator.json
+14484d9d6da7ebd97dca2cd4e8246e0c7bdc2878ec6e3c1d3fa3b79e43fcdd9c  challenge.ndjson
+d05109bc941f9c224193b0366503765f8d07befd4aa428d916e2b9cc81be4806  solution.ndjson
+nanoda kernel accepts the solution
+Lean default kernel accepts the solution
+Your solution is okay!
+Replay image sha256:a05c0edd3852871a6b1625f42c5b0b823b9d1271aaa8550b0d8e4510a80f34aa
+Cached solution source matches its Lake trace (27c63cc9a048c0ba)
+     3  Classical.choice, Quot.sound, propext
+PASS lab-axioms: 3 declaration(s) == expected set, standard axioms only
+Elaborating ComparatorChallenges/q5_boundary.lean
+944ef89ab40346bd90a09b53b18532299cfa69b6c4393f58aabb931dce562ed1  comparator.json
+0814ed4da512cfa4e483ea02f3d8a46256b5b03b53444219279182c2497a441b  challenge.ndjson
+c923dad837a3e761b47eadc3a5d156e82ce385b7a927a7eea509e8881afb0f32  solution.ndjson
+nanoda kernel accepts the solution
+Lean default kernel accepts the solution
+Your solution is okay!
+Replay image sha256:a05c0edd3852871a6b1625f42c5b0b823b9d1271aaa8550b0d8e4510a80f34aa
+Cached solution source matches its Lake trace (a04d8910c335d958)
+     1  Classical.choice, Quot.sound, propext
+PASS lab-axioms: 1 declaration(s) == expected set, standard axioms only
+Elaborating ComparatorChallenges/q5_graph.lean
+3241e60ce565dc05a7696f1f55fb139540543008b3aa52b9753375f00f887254  comparator.json
+b8e136175731dcb5e484fcbadeefabb770ca2c88477ca875e1b04692a76c3c04  challenge.ndjson
+5587e30b2a6bfb5634b181b858d10140ce7ba58fcec594f2a7c8ac27e983520f  solution.ndjson
+nanoda kernel accepts the solution
+Lean default kernel accepts the solution
+Your solution is okay!
+Replay image sha256:a05c0edd3852871a6b1625f42c5b0b823b9d1271aaa8550b0d8e4510a80f34aa
+Cached solution source matches its Lake trace (0d8085427a3b0332)
+     1  Classical.choice, Quot.sound, propext
+PASS lab-axioms: 1 declaration(s) == expected set, standard axioms only
+Elaborating ComparatorChallenges/q5_switch.lean
+d07b48f17b982fb47457342f145747ee5ad3dd17f569e802a68791bf0e059dd2  comparator.json
+1a25431c88b744534549f323dff81105f4b30dbd02149a2a6d60fc7e3ad86aca  challenge.ndjson
+0b0b2273a16895040981730b55a476315c4d7901f28203cc91d2a541eaaa3690  solution.ndjson
+nanoda kernel accepts the solution
+Lean default kernel accepts the solution
+Your solution is okay!
+Replay image sha256:a05c0edd3852871a6b1625f42c5b0b823b9d1271aaa8550b0d8e4510a80f34aa
+Cached solution source matches its Lake trace (ec334ea00b765509)
+     2  Classical.choice, Quot.sound, propext
+PASS lab-axioms: 2 declaration(s) == expected set, standard axioms only
+Elaborating ComparatorChallenges/q5_physical.lean
+e392bafb2aa55a10beaba5cfacd6eb4055cde7b830e429997a056d04ab946fc2  comparator.json
+ec14596ccc97fec6d9c474879d67909fa84e0d204806b1efaf99240aad8860e2  challenge.ndjson
+437b46e8dd0ae63ba5f940da9339ac8ade880cf0b029dea0a9773b2529747cae  solution.ndjson
+nanoda kernel accepts the solution
+Lean default kernel accepts the solution
+Your solution is okay!

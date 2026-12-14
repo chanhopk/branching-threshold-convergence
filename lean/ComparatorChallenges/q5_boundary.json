@@ -1,0 +1,7 @@
+{
+  "challenge_module": "q5_boundary",
+  "solution_module": "CyclicDualPhos.Q5Boundary",
+  "theorem_names": ["CyclicDualPhos.Q5.Physical.physical_escape","CyclicDualPhos.Q5.Physical.two_totals","CyclicDualPhos.Q5.Physical.universal_iff"],
+  "permitted_axioms": ["propext","Classical.choice","Quot.sound"],
+  "external_kernels": {"nanoda":["/opt/lean/bin/nanoda_bin"]}
+}

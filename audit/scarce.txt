@@ -1,0 +1,27 @@
+Docker server 29.5.2 (linux/aarch64)
+Replay image sha256:a05c0edd3852871a6b1625f42c5b0b823b9d1271aaa8550b0d8e4510a80f34aa
+Cached solution source matches its Lake trace (787cc1b2ea433abb)
+     1  Classical.choice, Quot.sound, propext
+PASS lab-axioms: 1 declaration(s) == expected set, standard axioms only
+Elaborating ComparatorChallenges/q7_scarce.lean
+
+real	0m2.242s
+user	0m0.906s
+sys	0m0.920s
+
+real	0m3.684s
+user	0m2.309s
+sys	0m1.116s
+
+real	0m11.885s
+user	0m8.913s
+sys	0m1.502s
+1648532069fa369b3117facb230e6c54f16b5d42b2bdec017c1cb8dff893f18f  comparator.json
+f86992dabdf46c1db8032cbbd799ddf0f2bff3a16347eaf7e89630c37266aa9a  challenge.ndjson
+7635229d9f1a9bf81fb42015b009a8b0e7e5c3088f326820d57d4d1d66285cc2  solution.ndjson
+Running sandboxed Comparator and nanoda in Linux
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

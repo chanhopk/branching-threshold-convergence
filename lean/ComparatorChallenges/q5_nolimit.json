@@ -1,0 +1,7 @@
+{
+  "challenge_module": "q5_nolimit",
+  "solution_module": "CyclicDualPhos.Q5NoLimit",
+  "theorem_names": ["CyclicDualPhos.Q5.Physical.no_limit","CyclicDualPhos.Q5.Physical.switch_failure"],
+  "permitted_axioms": ["propext","Classical.choice","Quot.sound"],
+  "external_kernels": {"nanoda":["/opt/lean/bin/nanoda_bin"]}
+}

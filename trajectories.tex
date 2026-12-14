@@ -1,0 +1,35 @@
+\begin{figure}[tbp]
+\centering
+%
+\begin{tikzpicture}[font=\small,>=Stealth,thick,line cap=round]
+\node[anchor=west,font=\small\bfseries] at (-.55,4.61) {(a)};
+\foreach \i/\yy/\sg/\side in {1/2.89/1/above,2/.45/-1/below}{
+\draw[rounded corners=5pt,draw=sea!70,fill=sea!6] (.81,\yy-.54) rectangle (4.18,\yy+.54);
+\node[draw=ink,fill=white,circle,inner sep=2pt,minimum size=8.3mm] (x\i) at (1.42,\yy) {\(x_\i\)};
+\node[draw=ink,fill=white,circle,inner sep=2pt,minimum size=8.3mm] (y\i) at (3.57,\yy) {\(y_\i\)};
+\node[draw=ochre,fill=white,circle,inner sep=2pt,minimum size=8.3mm] (z\i) at (.03,\yy) {\(z_\i\)};
+\draw[->,sea] (x\i)--node[above,font=\footnotesize]{\(qf_\i\)} (y\i);
+\draw[->,ink] (z\i)--node[above,pos=.35,font=\footnotesize,inner sep=1pt,fill=white]{\(h_\i\)} (x\i);
+\draw[->,ochre,rounded corners=3pt] (x\i) -- (1.42,\yy+\sg*.91) --node[\side,inner sep=1.3pt,font=\footnotesize,pos=.49]{\((1-q)f_\i\)} (.03,\yy+\sg*.91) -- (z\i);
+}
+\draw[->,ink] (y1) --node[near start,right]{\(g_1\)} (x2);
+\draw[->,ink,preaction={draw=white,line width=4pt,-,shorten >=8pt,shorten <=8pt}] (y2) --node[near start,right]{\(g_2\)} (x1);
+\begin{scope}[shift={(6.04,0)},x=.168cm,y=.312cm]
+\node[anchor=west,font=\small\bfseries] at (-4,14.78) {(b)\quad Distance \(\|U-U^*\|_1/S\)};
+\foreach \y in {0,3,6,9,12} {
+  \draw[gray!40,thin] (0,\y)--(48,\y);
+  \pgfmathtruncatemacro{\po}{\y-12}
+  \node[left] at (0,\y) {\(10^{\po}\)};
+}
+\foreach \x in {0,12,24,36,48} \draw[ink] (\x,0)--++(0,-.18)node[below]{\(\x\)};
+\draw[ink] (0,12)--(0,0)--(48,0);
+\draw[sea,line width=1.45pt,dashed] plot coordinates {\lowcurve};
+\draw[ochre,line width=1.45pt] plot coordinates {\highcurve};
+\node[anchor=west,text=ochre] at (2,10.9) {Higher total \(S_+\)};
+\node[anchor=east,text=sea] at (47,4.0) {Lower total \(S_-\)};
+\node at (24,-2.05) {Scaled time \(\tau\)};
+\end{scope}
+\end{tikzpicture}
+\caption{One network at two substrate totals. Panel (a) shows two coupled modules with separate enzyme pools (shaded). Each return site \(z_i\) has its own enzyme. Crossing arrows do not interact. Panel (b) shows \(\|U(t)-U^*\|_1/S\) on a logarithmic scale for the same relative perturbation of each equilibrium. One unit on the time axis is \(1/(e c_1)\) in physical time. The curves cover only the observation window. AI assisted with the diagram code in (a) and the simulation and plotting code in (b)}
+\label{traceplot}
+\end{figure}

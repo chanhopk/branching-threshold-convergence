@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or verification archive, please cite the paper and archive below."
+type: software
+title: "A branching threshold for global convergence in rapid-equilibrium networks with two-step enzyme sharing (Software and Verification Archive)"
+authors:
+  - family-names: "Park"
+    given-names: "Chan Ho"
+    email: "chanho@sju.ac.kr"
+    affiliation: "Department of Chemistry, Sejong University"
+    orcid: "https://orcid.org/0009-0008-9127-6243"
+repository-code: "https://github.com/chanhopk/branching-threshold-convergence"
+url: "https://doi.org/10.5281/zenodo.25202596"
+license: MIT
+version: "1.0.0"
+doi: "10.5281/zenodo.25202597"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25202596"
+    description: "Zenodo concept DOI (all versions)"
+preferred-citation:
+  type: article
+  title: "A branching threshold for global convergence in rapid-equilibrium networks with two-step enzyme sharing"
+  authors:
+    - family-names: "Park"
+      given-names: "Chan Ho"
+      email: "chanho@sju.ac.kr"
+      affiliation: "Department of Chemistry, Sejong University"
+      orcid: "https://orcid.org/0009-0008-9127-6243"
+  year: 2026
+  doi: "10.5281/zenodo.25202566"
+  url: "https://doi.org/10.5281/zenodo.25202566"

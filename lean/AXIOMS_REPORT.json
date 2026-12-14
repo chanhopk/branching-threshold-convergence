@@ -1,0 +1,72 @@
+{
+  "format": "lab-axioms-report/v1",
+  "pass": true,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "expected_count": 10,
+  "found_count": 10,
+  "missing": [],
+  "unexpected": [],
+  "duplicates": [],
+  "forbidden": {},
+  "axiom_sets": {
+    "Classical.choice, Quot.sound, propext": 10
+  },
+  "declarations": {
+    "CyclicDualPhos.Q5.Physical.physical_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Q5.Physical.physical_load": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Q5.Physical.graph_limits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Q5.Physical.same_network": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Q5.Physical.physical_escape": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Q5.Physical.two_totals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Q5.Physical.universal_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Q5.Physical.no_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Q5.Physical.switch_failure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Q5.Physical.scarce_switch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "input_sha256": "08d41a23b5c1be5ad2f57153913f06b370fbf0b52ca9f1e9a95b158eef9e5123",
+  "violations": []
+}

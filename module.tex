@@ -1,0 +1,33 @@
+\begin{figure}[tbp]
+\centering
+%
+\begin{tikzpicture}[font=\small,>=Stealth,line cap=round,thick]
+\node[anchor=west,font=\small\bfseries] at (-.25,4.92) {(a)};
+\draw[fill=sea!5,draw=sea!70,rounded corners=7pt] (.75,1.8) rectangle (5.1,4.37);
+\node[text=sea] at (2.92,3.94) {enzyme pool \(T\)};
+\node[draw=ink,circle,fill=white,minimum size=10mm] (x) at (1.55,2.94) {\(x\)};
+\node[draw=ink,circle,fill=white,minimum size=10mm] (y) at (4.30,2.94) {\(y\)};
+\draw[->,ink] (-.14,2.94) -- (x);
+\draw[->,sea] (x) --node[above]{\(q f\)} (y);
+\draw[->,ink] (y) --node[above]{\(g\)} (6.08,2.94);
+\draw[->,ochre] (x.south) -- (1.55,.87) --node[above]{\((1-q)f\)} (6.08,.87);
+\node[anchor=west,font=\footnotesize] at (.74,.28) {Both exits feed module starts.};
+\begin{scope}[shift={(7.88,.67)}]
+\node[anchor=west,font=\small\bfseries] at (-.64,4.25) {(b)};
+\fill[sea!12] (0,0)--(5.5,0)--(5.5,3.1)--cycle;
+\draw[->,ink] (0,0)--(5.9,0) node[right]{\(q\)};
+\draw[->,ink] (0,0)--(0,3.8) node[left]{\(d\)};
+\draw[ink] (-.08,3.1)--(.08,3.1);\draw[ink] (5.5,0)--(5.5,3.8);
+\draw[very thick,sea] (0,0)--(5.5,3.1) node[midway,above,sloped]{\(d=q\)};
+\node[anchor=east] at (0,3.1) {\(1\)};
+\node[below] at (5.5,0) {\(1\)};
+\node[below left] at (0,0) {\(0\)};
+\node[align=center,font=\small,text=ink] at (2.35,3.19) {\(d>q\)\\No universal guarantee};
+\node[align=center,font=\small,text=sea] at (3.88,.78) {\(d\le q\)\\All networks\\converge};
+\fill[ochre] ({5.5*(\retainval)},{3.1*(\ratioval)}) circle(2.8pt);
+\node[anchor=west,text=ochre,font=\footnotesize] at ({5.5*(\retainval)+.15},{3.1*(\ratioval)+.065}) {Fig.~\ref{traceplot}};
+\end{scope}
+\end{tikzpicture}
+\caption{\textbf{The boundary of the global convergence guarantee.} (a) One enzyme serves both steps. A fraction \(q\) of the first flux enters \(y\) at production. (b) All pairs share \(q\) and the catalytic rate ratio \(d=c_2/c_1\). The shaded region includes the diagonal. Above it, the ratios alone cannot guarantee convergence. The example in \cref{traceplot} (dot) has \(q<d<1\). A slower second step alone does not guarantee convergence. Both ratios are positive. AI assisted with the diagram code for both panels}
+\label{thresholdplot}
+\end{figure}

@@ -1,0 +1,7 @@
+{
+  "challenge_module": "q5_switch",
+  "solution_module": "CyclicDualPhos.Q5Switch",
+  "theorem_names": ["CyclicDualPhos.Q5.Physical.same_network"],
+  "permitted_axioms": ["propext","Classical.choice","Quot.sound"],
+  "external_kernels": {"nanoda":["/opt/lean/bin/nanoda_bin"]}
+}

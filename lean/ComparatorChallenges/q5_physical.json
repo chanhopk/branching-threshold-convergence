@@ -1,0 +1,7 @@
+{
+  "challenge_module": "q5_physical",
+  "solution_module": "CyclicDualPhos.Q5Physical",
+  "theorem_names": ["CyclicDualPhos.Q5.Physical.physical_order","CyclicDualPhos.Q5.Physical.physical_load"],
+  "permitted_axioms": ["propext","Classical.choice","Quot.sound"],
+  "external_kernels": {"nanoda":["/opt/lean/bin/nanoda_bin"]}
+}

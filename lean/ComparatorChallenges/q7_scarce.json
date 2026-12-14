@@ -1,0 +1,7 @@
+{
+  "challenge_module": "q7_scarce",
+  "solution_module": "CyclicDualPhos.Q7Scarce",
+  "theorem_names": ["CyclicDualPhos.Q5.Physical.scarce_switch"],
+  "permitted_axioms": ["propext","Classical.choice","Quot.sound"],
+  "external_kernels": {"nanoda":["/opt/lean/bin/nanoda_bin"]}
+}
